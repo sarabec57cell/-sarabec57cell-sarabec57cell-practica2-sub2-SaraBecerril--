@@ -1,0 +1,116 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 20px;
+}
+
+.app {
+width: 100%;
+max-width: 380px;
+background: #ffffff;
+border-radius: 25px;
+padding: 20px;
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.encabezado {
+text-align: center;
+margin-bottom: 20px;
+}
+
+.encabezado h1 {
+font-size: 1.8rem;
+color: #4a4a4a;
+}
+
+.encabezado p {
+color: #6b6b6b;
+font-size: 0.95rem;
+}
+
+.tarjeta {
+background: #ffe5ec;
+border-radius: 18px;
+padding: 15px;
+margin-bottom: 15px;
+}
+
+.perfil {
+text-align: center;
+}
+
+.perfil img {
+width: 80px;
+margin-bottom: 10px;
+}
+
+.perfil h2 {
+color: #444;
+margin-bottom: 5px;
+}
+
+.menu h2,
+.info h2 {
+margin-bottom: 10px;
+color: #7a6c8f;
+}
+
+.menu button {
+width: 100%;
+padding: 12px;
+margin-bottom: 8px;
+border: none;
+border-radius: 12px;
+background: #cdb4db;
+color: #3a3a3a;
+font-size: 1rem;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.menu button:hover {
+background: #b5a3c9;
+}
+
+.info p {
+color: #555;
+line-height: 1.5;
+}
+
+.barra-inferior {
+display: flex;
+justify-content: space-around;
+background: #d8f3dc;
+color: #3a5a40;
+padding: 12px;
+border-radius: 15px;
+font-size: 1.3rem;
+}
+
+@media (max-width: 480px) {
+
+.app {
+max-width: 100%;
+border-radius: 20px;
+padding: 15px;
+}
+
+.encabezado h1 {
+font-size: 1.5rem;
+}
+
+.menu button {
+font-size: 0.95rem;
+}
+
+}
